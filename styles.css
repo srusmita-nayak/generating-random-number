@@ -1,0 +1,12 @@
+#container{
+    display:block;
+    text-align: center;
+}
+#btn{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: small;
+    background-color: aquamarine;
+    color:blue;
+    border-radius: 2px;
+}
